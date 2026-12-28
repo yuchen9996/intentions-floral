@@ -542,3 +542,33 @@ em { font-style: italic; color: var(--rose); }
 .choices { gap: 12px; }
 .choices input { width: 20px; height: 20px; }
 .choices input:checked { box-shadow: inset 0 0 0 5px #3b2f29; }
+
+/* Footer: email where the badge used to be */
+.foot-email { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 0.95rem; color: var(--burgundy); border-bottom: 1px solid var(--line); padding-bottom: 2px; overflow-wrap: anywhere; }
+.foot-email:hover, .foot-email:focus-visible { border-bottom-color: currentColor; }
+
+/* About: compact quote band */
+.about { padding: 26px 0; }
+.about .quote { font-size: 1.3rem; font-weight: 500; line-height: 1.4; max-width: 660px; margin: 0 auto 10px; text-wrap: balance; }
+.about .text-link { font-size: 0.85rem; }
+.about .about-email { font-size: 1.1rem; letter-spacing: 0.04em; overflow-wrap: anywhere; }
+
+/* About: smaller "We specialize in" section */
+.spec { padding: 32px 0 40px; }
+.spec h2 { font-size: clamp(1.7rem, 2.4vw, 2.1rem); margin-bottom: 18px; }
+.spec-row { grid-template-columns: 36px 1fr 28px; column-gap: 12px; padding: 12px 0 14px; }
+.spec-num { font-size: 0.95rem; padding-top: 4px; }
+.spec-title { font-size: 1.35rem; }
+.spec-desc { max-width: none; margin-top: 2px; font-size: 0.92rem; }
+.spec-arrow { font-size: 1.1rem; padding-top: 3px; }
+.spec { padding: 20px 0 22px; }
+.spec h2 { margin-bottom: 10px; }
+.spec-row { padding: 6px 0 7px; }
+.spec-title { font-size: 1.25rem; }
+.spec-desc { margin-top: 0; line-height: 1.45; }
+.intro.about-intro { padding-bottom: 24px; }
+
+/* Home: larger Inquire link, set in toward the center */
+.stage-foot { align-items: flex-end; }
+.stage-foot a { font-size: 1.1rem; margin: 0 7vw 14px 0; padding-bottom: 5px; }
+@media (max-width: 760px) { .stage-foot { gap: 10px; } .stage-foot a { font-size: 0.76rem; margin: 0; } }
