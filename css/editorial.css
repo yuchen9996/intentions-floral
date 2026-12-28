@@ -572,3 +572,6 @@ em { font-style: italic; color: var(--rose); }
 .stage-foot { align-items: flex-end; }
 .stage-foot a { font-size: 1.45rem; margin: 0; padding-bottom: 4px; }
 @media (max-width: 760px) { .stage-foot { gap: 10px; } .stage-foot a { font-size: 0.9rem; } }
+
+/* About: no dividing lines between the services */
+.spec .spec-row, .spec .spec-row:last-child, .spec .spec-row:hover, .spec .spec-row:focus-visible { border: 0; }
