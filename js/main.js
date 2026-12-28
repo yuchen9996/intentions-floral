@@ -51,9 +51,9 @@ document.addEventListener('DOMContentLoaded', () => {
   /* Floating "Text us" button */
   const textUs = document.createElement('a');
   textUs.className = 'text-us';
-  textUs.href = 'sms:+19172000466';
+  textUs.href = 'sms:+14134618023';
   textUs.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.6-.8L3 21l1.9-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 10.5h7M8.5 13.5h4"/></svg><span>Text us</span>';
-  textUs.setAttribute('aria-label', 'Text us at (917) 200-0466');
+  textUs.setAttribute('aria-label', 'Text us at (413) 461-8023');
   document.body.appendChild(textUs);
 
   /* Photo carousel arrows */
@@ -150,7 +150,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (formError) formError.classList.remove('visible');
 
       if (!CONTACT_FORM_ENDPOINT) {
-        showError('Our online form is not connected yet. Please email hello@intentionsfloral.com or text (917) 200-0466.');
+        showError('Our online form is not connected yet. Please email hello@intentionsfloral.com or text (413) 461-8023.');
         return;
       }
 
@@ -165,7 +165,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (formSuccess) formSuccess.classList.add('visible');
         contactForm.reset();
       } catch (err) {
-        showError('Sorry, something went wrong. Please email hello@intentionsfloral.com or text (917) 200-0466.');
+        showError('Sorry, something went wrong. Please email hello@intentionsfloral.com or text (413) 461-8023.');
       } finally {
         submitBtn.disabled = false;
       }

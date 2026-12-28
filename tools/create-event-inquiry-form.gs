@@ -13,7 +13,7 @@ function createEventInquiryForm() {
   var form = FormApp.create('Intentions Floral: Event Inquiry');
   form.setDescription(
     'Share a few details about your event and we will follow up with a personalized quote. ' +
-    'For faster service, call (917) 200-0466 or email hello@intentionsfloral.com.'
+    'For faster service, call (413) 461-8023 or email hello@intentionsfloral.com.'
   );
   form.setConfirmationMessage(
     'Thank you! We have received your inquiry and will be in touch soon.'
